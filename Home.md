@@ -1,6 +1,8 @@
 Welcome to WinFlow wiki!
 
-- Quickstart: [[Quickstart]]
-- Language: [[Language]]
-- Commands: [[Commands]]
-- Installer: [[Installer]]
+- **Quickstart**: [[Quickstart]] — быстрый старт
+- **Language**: [[Language]] — синтаксис и команды
+- **Commands**: [[Commands]] — справочник команд
+- **Installer**: [[Installer]] — инсталляция и запуск
+
+WinFlow — консольный скриптовый язык для Windows.
